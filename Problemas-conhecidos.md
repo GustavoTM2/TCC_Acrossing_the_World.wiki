@@ -19,7 +19,7 @@ O jogo foi validado no **Play do Editor**. A tentativa de exportação foi bloqu
 
 ## Se o cenário não aparecer
 
-Confirme que abriu a **cena jogável correta**, e não uma cena vazia ou uma versão original ainda sem a integração. As cenas estão listadas em [Abrir e testar](Abrir-e-testar).
+Confirme que abriu a **cena jogável correta**, e não uma cena vazia ou uma versão original ainda sem a integração. As cenas estão listadas em [Abrir e testar](https://github.com/GustavoTM2/TCC_Acrossing_the_World/wiki/Abrir-e-testar).
 
 Aguarde a importação e a compilação da Unity. Se houver erros vermelhos no Console, registre a primeira mensagem completa e o nome da cena antes de tentar alterações.
 

@@ -44,4 +44,4 @@ Baixe a versão atual do repositório e abra a pasta extraída na versão corret
 
 Uma cópia baixada anteriormente não recebe atualizações sozinha. Com GitHub Desktop, use **Fetch origin** e, quando houver atualizações, **Pull origin**. Pelo navegador, baixe um novo ZIP.
 
-O caminho validado atualmente é o **Play do Editor**. Veja [Problemas conhecidos](Problemas-conhecidos) antes de tentar exportar um executável.
+O caminho validado atualmente é o **Play do Editor**. Veja [Problemas conhecidos](https://github.com/GustavoTM2/TCC_Acrossing_the_World/wiki/Problemas-conhecidos) antes de tentar exportar um executável.

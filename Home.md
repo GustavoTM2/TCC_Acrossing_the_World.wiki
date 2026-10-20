@@ -8,14 +8,14 @@ A agência presente nos diálogos é a **Horizon Travel**. A aventura combina co
 
 | Página | O que você encontra |
 |---|---|
-| [Abrir e testar](Abrir-e-testar) | Como baixar o projeto, abrir na Unity e demonstrar as cenas |
-| [Controles](Controles) | Teclas e ações disponíveis em cada fase |
-| [Egito](Egito) | Missão de Amira, guia, pirâmide, Rami e escaravelho |
-| [Brasil](Brasil) | Exploração de Lucas pela praia e o desafio planejado |
-| [Código e componentes](Codigo-e-componentes) | Responsabilidade dos principais scripts e componentes |
-| [Planejamento](Planejamento) | Melhorias concluídas e próximas entregas |
-| [Contribuir com o projeto](Contribuir) | Organização dos arquivos, commits e trabalho em equipe |
-| [Problemas conhecidos](Problemas-conhecidos) | Limitações atuais e orientações de diagnóstico |
+| [Abrir e testar](https://github.com/GustavoTM2/TCC_Acrossing_the_World/wiki/Abrir-e-testar) | Como baixar o projeto, abrir na Unity e demonstrar as cenas |
+| [Controles](https://github.com/GustavoTM2/TCC_Acrossing_the_World/wiki/Controles) | Teclas e ações disponíveis em cada fase |
+| [Egito](https://github.com/GustavoTM2/TCC_Acrossing_the_World/wiki/Egito) | Missão de Amira, guia, pirâmide, Rami e escaravelho |
+| [Brasil](https://github.com/GustavoTM2/TCC_Acrossing_the_World/wiki/Brasil) | Exploração de Lucas pela praia e o desafio planejado |
+| [Código e componentes](https://github.com/GustavoTM2/TCC_Acrossing_the_World/wiki/Codigo-e-componentes) | Responsabilidade dos principais scripts e componentes |
+| [Planejamento](https://github.com/GustavoTM2/TCC_Acrossing_the_World/wiki/Planejamento) | Melhorias concluídas e próximas entregas |
+| [Contribuir com o projeto](https://github.com/GustavoTM2/TCC_Acrossing_the_World/wiki/Contribuir) | Organização dos arquivos, commits e trabalho em equipe |
+| [Problemas conhecidos](https://github.com/GustavoTM2/TCC_Acrossing_the_World/wiki/Problemas-conhecidos) | Limitações atuais e orientações de diagnóstico |
 
 ## Estado documentado
 
