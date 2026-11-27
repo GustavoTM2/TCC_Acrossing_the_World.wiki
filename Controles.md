@@ -1,17 +1,25 @@
 # Controles
 
-Clique na aba **Game** durante o Play para que ela receba as entradas do teclado.
+No Unity Editor, clique na aba **Game** durante o Play para que ela receba as entradas do teclado.
 
-| Entrada | Egito — Amira | Brasil — Lucas |
-|---|---|---|
-| A / D ou ← / → | Caminhar lateralmente | Caminhar lateralmente |
-| W / S ou ↑ / ↓ | Andar em profundidade | Andar em profundidade |
-| Espaço | Pular | Sem ação nesta versão |
-| E / Enter | Interagir e avançar diálogos | Sem interação implementada |
-| Mouse | Escolher **Continuar a fase** na conclusão | Sem menu de conclusão |
+## Menu
 
-A movimentação em profundidade é limitada por paredes invisíveis. No interior da pirâmide, a câmera acompanha somente o deslocamento lateral; a personagem pode se aproximar ou se afastar dentro da área permitida.
+| Entrada | Ação |
+|---|---|
+| W/S ou ↑/↓ | Selecionar Jogar, Opções, Créditos ou Sair |
+| A/D ou ←/→ | Escolher o país na seleção de destinos |
+| Enter ou clique | Confirmar a opção |
+| Esc | Voltar a partir da seleção de destinos |
 
-Durante diálogos e transições do Egito, o controle de exploração fica bloqueado conforme o estado da fase. Para conversar com Rami, é necessário chegar ao patamar da escadaria: estar próximo no piso inferior não é suficiente.
+## Fases
 
-Na tela de conquista, **E/Enter não fecha o painel**. Use **Continuar a fase**. O botão **Voltar para o menu** já aparece, mas ainda está desativado.
+| Entrada | Ação |
+|---|---|
+| A/D ou ←/→ | Caminhar lateralmente |
+| W/S ou ↑/↓ | Andar em profundidade |
+| E ou Enter | Interagir perto de um personagem ou porta e avançar diálogos |
+| Espaço | Pular no Egito ou realizar o desafio de embaixadinhas no Brasil |
+| Mouse | Preparar as pizzas na Itália e escolher botões de interface |
+| Esc | Acessar a pausa quando disponível |
+
+A pausa oferece **Continuar**, ajustes de volume e luminosidade e retorno ao menu. Na conclusão das fases, use **Continuar Explorando** ou **Voltar ao Menu**.
