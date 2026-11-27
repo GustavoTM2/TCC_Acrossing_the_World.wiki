@@ -1,28 +1,17 @@
-# Brasil — Praia do Rio de Janeiro
+# Brasil — Raízes Tropicais
 
-A fase brasileira está na etapa de exploração inicial. **Lucas já caminha pela praia**, com câmera em 2,5D, animação e uma área delimitada.
+Lucas visita uma praia do Rio de Janeiro, conversa com o guia da Horizon Travel e encontra um morador que o desafia a fazer embaixadinhas. O **berimbau antigo**, associado à capoeira no diálogo, é a recompensa da fase.
 
-## O que está implementado
+## Percurso
 
-- Cena jogável em `Assets/TCCBrasil/Scenes/Brasil_Praia_Jogavel.unity`.
-- Movimento lateral e em profundidade com `CharacterController`.
-- Gravidade, contato com o chão e colisão.
-- Modelo e animação de caminhada fornecidos pela equipe.
-- Quatro paredes invisíveis, delimitando aproximadamente 50 metros de extensão e 8 metros de profundidade.
-- Câmera de acompanhamento e instruções de movimento na tela.
+1. Aproxime-se do guia e use **E** ou **Enter** para conversar.
+2. Siga pela praia até o morador e leia as instruções do desafio.
+3. Pressione **Espaço** para iniciar. Após a contagem regressiva, aperte a tecla quando o indicador entrar na faixa verde. Solte-a entre os toques.
+4. Complete **dez toques consecutivos**. A faixa muda de posição e largura após cada acerto. Se errar, tente novamente.
+5. Na conquista, escolha **Continuar Explorando** para voltar à praia ou **Voltar ao Menu** para escolher outro destino.
 
-A cena jogável deriva do cenário `Assets/Scenes/brasil.unity`, preservando a cena original.
+A prévia do berimbau gira no painel de conquista. Na praia, Lucas usa um `CharacterController` com movimento lateral, profundidade limitada, gravidade e colisões.
 
-## Desafio planejado
+**Cena:** `Assets/TCCBrasil/Scenes/Brasil_Praia_Jogavel.unity`
 
-O primeiro minigame será um campeonato de embaixadinhas. A proposta definida é apertar **Espaço no momento certo** para manter a bola no ar e completar **dez embaixadinhas consecutivas**.
-
-Essa mecânica ainda não está implementada. O modelo de Lucas foi fornecido, mas não foi recebida uma animação específica de embaixadinha.
-
-Também estão previstas a presença do guia, outro personagem brasileiro, os diálogos e a tela de prêmio. Chão e escala dos elementos ainda serão revisados.
-
-## Como demonstrar agora
-
-Abra a cena, entre em Play e use **A/D e W/S**, ou as setas. Apresente a caminhada, a animação e a limitação da área. Espaço e E não iniciam minigame ou conversa nesta entrega.
-
-[Registro técnico da exploração](https://github.com/GustavoTM2/TCC_Acrossing_the_World/blob/main/Docs/BRASIL_EXPLORACAO.md)
+[Registro técnico da fase](https://github.com/GustavoTM2/TCC_Acrossing_the_World/blob/main/Docs/BRASIL_EXPLORACAO.md) · [Lógica da fase](https://github.com/GustavoTM2/TCC_Acrossing_the_World/blob/main/Assets/TCCBrasil/Runtime/BrazilStage.cs)
