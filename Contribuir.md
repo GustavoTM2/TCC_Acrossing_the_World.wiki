@@ -24,7 +24,7 @@ Mova ou renomeie assets pelo painel Project da Unity quando possível, para pres
 Exemplos de mensagens para futuras entregas, quando realmente concluídas:
 
 - `fix: ajustar escala dos objetos da praia`
-- `feat: adicionar desafio de embaixadinhas`
+- `feat: adicionar um diálogo à fase`
 - `docs: atualizar instrucoes de teste`
 
 Divida os commits por mudanças reais e revisáveis. Registre o trabalho conforme ele acontece, mantendo descrições fiéis ao conteúdo.
