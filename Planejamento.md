@@ -1,44 +1,18 @@
 # Planejamento
 
-Estado registrado em **20/10/2026**. Esta página distingue funcionalidades existentes de propostas futuras.
+## Evolução registrada no repositório
 
-## Egito — concluído
+| Data | Alteração |
+|---|---|
+| 23/11/2026 | Atualização dos créditos, da seleção de destinos e dos painéis de conclusão das quatro fases. [Commit](https://github.com/GustavoTM2/TCC_Acrossing_the_World/commit/d13e5e6b29961d2babe104c6e89423d0eee1756c) |
+| 26/11/2026 | Integração da rua e do restaurante remodelados da Itália e remoção de cenas antigas e de demonstração. [Commit](https://github.com/GustavoTM2/TCC_Acrossing_the_World/commit/a592ac7c11189e28598f32fdee594af86524265c) |
+| 27/11/2026 | Revisão dos diálogos, da caminhada e das sete cenas de fase. [Commit](https://github.com/GustavoTM2/TCC_Acrossing_the_World/commit/3123a82f004d16eb1790d2e1338433d54d52b9dd) |
 
-- [x] Movimento lateral e em profundidade com limites invisíveis.
-- [x] Ajuste da altura visual de Amira e da posição inicial no exterior.
-- [x] Materiais substitutos para a vegetação.
-- [x] Estrutura interna da pirâmide e percurso pela escadaria.
-- [x] Rami no patamar junto ao portal.
-- [x] Câmera interna em trilho, dentro da sala, elevada à altura da múmia.
-- [x] Diálogos do guia e de Rami conforme o roteiro Horizon Travel.
-- [x] Transição com tela preta na entrada e na saída.
-- [x] Caixas de texto e avisos com apresentação revisada.
-- [x] Entrega do escaravelho e prévia girando na interface.
-- [x] Opção de continuar explorando com o escaravelho no canto.
+## Verificações pendentes de registro
 
-## Egito — próximas alterações
+- Registrar uma execução completa dos quatro destinos na versão usada para a apresentação.
+- Registrar as transições, as recompensas, a pausa e as duas opções de conclusão em cada destino.
+- Confirmar a execução no computador da escola e registrar a exportação para Windows quando houver um resultado verificável.
+- Atualizar as capturas dos quatro destinos e do menu para a versão apresentada.
 
-- [ ] Integrar o botão **Voltar para o menu**.
-- [ ] Criar a porta da parte interna do Egito.
-
-## Brasil — concluído
-
-- [x] Lucas caminhando pela praia em 2,5D.
-- [x] Câmera, animação, gravidade e paredes invisíveis.
-- [x] Aviso com controles de exploração.
-
-## Brasil — próximas alterações
-
-- [ ] Revisar o chão.
-- [ ] Ajustar a escala dos elementos.
-- [ ] Implementar dez embaixadinhas consecutivas usando Espaço no momento certo.
-- [ ] Adicionar o outro personagem brasileiro.
-- [ ] Criar a tela de prêmio.
-- [ ] Adicionar o guia e integrar os diálogos.
-
-## Pendências técnicas
-
-- [ ] Preparar as configurações globais da URP na versão correta para voltar a testar a exportação de um executável.
-- [ ] Conferir a execução na instalação da Unity utilizada pela escola.
-
-Não há datas de entrega definidas nesta página. As melhorias são implementadas, testadas e registradas em commits conforme o desenvolvimento avança.
+[Guia de teste](https://github.com/GustavoTM2/TCC_Acrossing_the_World/wiki/Abrir-e-testar) · [Histórico de problemas e testes](https://github.com/GustavoTM2/TCC_Acrossing_the_World/wiki/Problemas-conhecidos)
