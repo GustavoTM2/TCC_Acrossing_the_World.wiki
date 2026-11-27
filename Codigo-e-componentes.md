@@ -1,30 +1,37 @@
 # Código e componentes
 
-Os scripts são escritos em **C#**. A Unity executa os componentes associados aos objetos das cenas. As pastas `Runtime` contêm o comportamento do jogo; as pastas `Editor` contêm ferramentas de preparação e teste dentro do Editor.
+O projeto usa **C#**, **Unity 6000.5.7f1** e **URP 17.5.0**. As pastas `Runtime` contêm o comportamento do jogo. As pastas `Editor` guardam ferramentas de configuração e verificação no Unity Editor.
 
-## Organização
+## Módulos
 
-```text
-Assets/
-  TCCEgito/
-    Runtime/   movimento, câmera, diálogos, missão e interface
-    Editor/    ferramentas de integração e configuração
-    Scenes/    exterior e interior jogáveis
-  TCCBrasil/
-    Runtime/   movimento de Lucas e instruções na tela
-    Editor/    integração da praia e validação
-    Scenes/    praia jogável
-Packages/      dependências da Unity
-ProjectSettings/ configurações e versão do projeto
-Docs/          registros técnicos
-```
+| Diretório | Responsabilidade | Componentes para consulta |
+|---|---|---|
+| `Assets/TCCMenu` | Menu, seleção de destinos, opções, créditos e progresso | `TravelMenu`, `TravelProgress` |
+| `Assets/TCCEgito` | Pirâmide, interação, diálogos, câmera e escaravelho | `EgyptStage`, `EgyptStageUI`, `EgyptPlayer25D`, `EgyptSceneTransition` |
+| `Assets/TCCBrasil` | Praia, conversas, desafio de embaixadinhas e berimbau | `BrazilStage`, `BrazilStageUI`, `BrazilTimingChallenge`, `BrazilPlayer25D` |
+| `Assets/TCCItalia` | Rua, restaurante, diálogos, preparo das pizzas e recompensa | `ItaliaAvvio`, `ItaliaFase` |
+| `Assets/TCCJapao` | Exterior, interior do templo, diálogos e entrega da katana | `JapanQuest` |
+| `Packages` e `ProjectSettings` | Dependências, versão da Unity e configuração das cenas | `manifest.json`, `ProjectVersion.txt`, `EditorBuildSettings.asset` |
+
+## Fluxo do jogo
+
+1. [TravelMenu](https://github.com/GustavoTM2/TCC_Acrossing_the_World/blob/main/Assets/TCCMenu/Runtime/TravelMenu.cs) recebe a seleção por teclado ou mouse e abre a cena de entrada do destino.
+2. O componente da fase controla diálogos, objetivos, transições e recompensa. `DialogueShot` faz o enquadramento em conversas.
+3. [TravelProgress](https://github.com/GustavoTM2/TCC_Acrossing_the_World/blob/main/Assets/TCCMenu/Runtime/TravelProgress.cs) registra o progresso da sessão com `PlayerPrefs`. As conquistas aparecem ao retornar ao menu, e uma nova execução reinicia o progresso.
+4. `EgyptSceneTransition` recobre a tela durante o carregamento. `StageExperience` reúne recursos como a pausa nas fases.
+
+## Desafios e missões
+
+- [Lógica do desafio de embaixadinhas](https://github.com/GustavoTM2/TCC_Acrossing_the_World/blob/main/Assets/TCCBrasil/Runtime/BrazilTimingChallenge.cs)
+- [Missão e minigame da Itália](https://github.com/GustavoTM2/TCC_Acrossing_the_World/blob/main/Assets/TCCItalia/Scripts/ItaliaFase.cs)
+- [Missão do Japão](https://github.com/GustavoTM2/TCC_Acrossing_the_World/blob/main/Assets/TCCJapao/Runtime/JapanQuest.cs)
 
 ## Movimento e limites
 
 | Componente ou script | Responsabilidade |
 |---|---|
 | `CharacterController` | Move uma cápsula física considerando chão, degraus e colisões |
-| `EgyptInput.cs` | Centraliza a leitura das teclas usadas pelas fases |
+| `EgyptInput.cs` | Reúne entradas usadas pelo Egito e pelo Brasil |
 | `EgyptPlayer25D.cs` | Controla Amira, incluindo movimento, gravidade, pulo e ajuste visual de altura |
 | `BrazilPlayer25D.cs` | Controla a caminhada de Lucas, a direção do modelo e a gravidade |
 | `EgyptMovementBounds.cs` | Cria quatro barreiras invisíveis com `BoxCollider` |
@@ -62,7 +69,7 @@ As falas também ficam salvas nas cenas. Ao alterar `EgyptDialogueContent.cs`, o
 | `EgyptStageUI.cs` | Desenha objetivos, caixas de diálogo e painel de conquista |
 | `EgyptSceneTransition.cs` | Escurece a tela, carrega o destino e revela a nova cena |
 | `EgyptScarabDisplay.cs` | Renderiza o escaravelho 3D girando para a interface |
-| `BrazilExplorationHUD.cs` | Mostra o título e os controles da praia |
+| `BrazilStageUI.cs` | Mostra objetivos, diálogos, desafio e conquista do Brasil |
 
 A interface do Egito utiliza IMGUI. A cobertura de transição usa um Canvas de tela inteira que permanece durante a troca de cena e utiliza tempo independente da pausa.
 
