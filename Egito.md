@@ -1,6 +1,6 @@
 # Egito — Areias do Tempo
 
-Amira explora o exterior de uma pirâmide, recebe orientações da Horizon Travel e entra na construção para conhecer Rami. Ao concluir a conversa, recebe o **Velho Escaravelho**.
+Amira explora o exterior de uma pirâmide, recebe orientações do guia da agência fictícia Horizon Travel e entra na construção para conhecer Rami. Ao concluir a conversa, recebe o **Velho Escaravelho**.
 
 ## Cenas
 
@@ -11,9 +11,9 @@ Amira explora o exterior de uma pirâmide, recebe orientações da Horizon Trave
 
 ## Sequência da missão
 
-**Conversar com o guia → entrar na pirâmide → subir até Rami → concluir o diálogo → receber o escaravelho → continuar explorando.**
+**Conversar com o guia → entrar na pirâmide → subir até Rami → concluir o diálogo → receber o escaravelho → escolher como prosseguir.**
 
-O guia apresenta o destino em **cinco caixas de diálogo**. Rami possui **onze caixas**, com temas como o Nilo, a escrita, a construção das pirâmides, a mumificação e o simbolismo do escaravelho, além da parte fictícia da aventura.
+O guia apresenta o destino antes da entrada na pirâmide. Rami conversa com Amira sobre o Nilo, a escrita, as pirâmides, a mumificação e o simbolismo do escaravelho ao longo da aventura.
 
 As falas foram integradas a partir do roteiro fornecido pela equipe, `Falas_Horizon_Travel.docx`. O conteúdo está centralizado em `EgyptDialogueContent.cs` e aplicado às duas cenas. O documento original permanece uma referência de roteiro; não é necessário copiá-lo para abrir o jogo.
 
@@ -33,10 +33,10 @@ Ao entrar ou sair, a tela escurece até o preto completo. A nova cena é carrega
 
 O escaravelho é entregue somente ao concluir o diálogo de Rami. Após a entrega animada, abre-se o painel de conquista com uma prévia 3D girando.
 
-- **Continuar a fase:** fecha o painel e libera a exploração.
-- **Voltar para o menu:** aparece desativado; depende da futura integração do menu.
+- **Continuar Explorando** fecha o painel e libera a exploração.
+- **Voltar ao Menu** retorna ao menu principal do jogo.
 
-Ao continuar, o escaravelho permanece girando no canto direito, inclusive após retornar ao exterior. O progresso vale para a sessão atual; não há salvamento permanente.
+Ao continuar, o escaravelho permanece girando no canto direito, inclusive após retornar ao exterior. O progresso vale para a sessão atual.
 
 ## Apresentação
 
