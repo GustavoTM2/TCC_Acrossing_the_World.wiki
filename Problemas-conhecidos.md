@@ -17,3 +17,5 @@ O [registro técnico de outubro](https://github.com/GustavoTM2/TCC_Acrossing_the
 ## Evidências de teste
 
 Os registros técnicos trazem verificações anteriores de movimento, diálogos, transições e recompensas do [Egito](https://github.com/GustavoTM2/TCC_Acrossing_the_World/blob/main/Docs/EGITO_CORRECOES.md) e do [Brasil](https://github.com/GustavoTM2/TCC_Acrossing_the_World/blob/main/Docs/BRASIL_EXPLORACAO.md). A revisão desta wiki foi feita com leitura do código e das configurações de 27/11/2026. A validação em Play e a exportação dessa revisão seguem sem registro nesta wiki.
+
+Os registros de dezembro, com as correções implementadas e os testes ainda pendentes, estão em [Bugs e melhorias](https://github.com/GustavoTM2/TCC_Acrossing_the_World/wiki/Bugs-e-Melhorias). A exportação final continua sem validação integral documentada.

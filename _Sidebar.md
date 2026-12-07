@@ -19,3 +19,5 @@
 - [Problemas conhecidos](https://github.com/GustavoTM2/TCC_Acrossing_the_World/wiki/Problemas-conhecidos)
 
 [Repositório Unity](https://github.com/GustavoTM2/TCC_Acrossing_the_World)
+
+- [Bugs e melhorias](https://github.com/GustavoTM2/TCC_Acrossing_the_World/wiki/Bugs-e-Melhorias)

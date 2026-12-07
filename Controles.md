@@ -23,3 +23,12 @@ No Unity Editor, clique na aba **Game** durante o Play para que ela receba as en
 | Esc | Acessar a pausa quando disponível |
 
 A pausa oferece **Continuar**, ajustes de volume e luminosidade e retorno ao menu. Na conclusão das fases, use **Continuar Explorando** ou **Voltar ao Menu**.
+
+## Câmera da Itália interna
+
+| Entrada | Ação |
+|---|---|
+| Botão direito do mouse + movimento | Girar a câmera na exploração |
+| R | Centralizar a câmera |
+| 1 / 2 / 3 (segurar) | Observar TVs / quadro da corrida / quadro da equipe |
+| Soltar 1 / 2 / 3 | Retornar à exploração |

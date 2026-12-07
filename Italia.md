@@ -14,7 +14,13 @@ Use o mouse para preparar as pizzas. O cenário da rua e o interior do restauran
 
 | Ambiente | Cena |
 |---|---|
-| Rua | `Assets/TCCItalia/Scenes/ITALIA_RUA.unity` |
-| Restaurante | `Assets/TCCItalia/Scenes/ITALIA_RESTAURANTE.unity` |
+| Rua | `Assets/TCCItalia/Cenas/ITALIA_RUA.unity` |
+| Restaurante | `Assets/TCCItalia/Cenas/ITALIA_RESTAURANTE.unity` |
 
-[Lógica da fase e do minigame](https://github.com/GustavoTM2/TCC_Acrossing_the_World/blob/main/Assets/TCCItalia/Scripts/ItaliaFase.cs)
+[Lógica da fase e do minigame](https://github.com/GustavoTM2/TCC_Acrossing_the_World/blob/main/Assets/TCCItalia/Programacao/ItaliaFase.cs)
+
+## Exploração e interação no restaurante
+
+Segure o botão direito do mouse e mova-o para girar a câmera. R centraliza a câmera; mantenha 1, 2 ou 3 pressionado para observar as TVs, o quadro da corrida ou o quadro da equipe. Solte a tecla para retornar à exploração. As quatro TVs exibem conteúdos distintos; uma reproduz um vídeo sem áudio. A preparação das pizzas utiliza Raycast para identificar as áreas de interação, mantendo a mecânica de arrastar e preparar os ingredientes.
+
+Veja as alterações e limites da validação em [Bugs e melhorias](https://github.com/GustavoTM2/TCC_Acrossing_the_World/wiki/Bugs-e-Melhorias).

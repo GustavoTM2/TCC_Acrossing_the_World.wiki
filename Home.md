@@ -32,4 +32,4 @@ A **Friends Dev** é a desenvolvedora fictícia do projeto. A **Horizon Travel**
 
 **Unity 6000.5.7f1 · C# · URP 17.5.0**
 
-As páginas descrevem as sete cenas das quatro fases e a cena do menu conforme o [código de 27/11/2026](https://github.com/GustavoTM2/TCC_Acrossing_the_World/commit/3123a82f004d16eb1790d2e1338433d54d52b9dd). Consulte [Problemas conhecidos](https://github.com/GustavoTM2/TCC_Acrossing_the_World/wiki/Problemas-conhecidos) para o escopo da validação e o histórico de exportação.
+A referência mais recente do jogo é o [commit 32a8200 de 07/12/2026](https://github.com/GustavoTM2/TCC_Acrossing_the_World/commit/32a8200). Consulte o registro de [Bugs e melhorias](https://github.com/GustavoTM2/TCC_Acrossing_the_World/wiki/Bugs-e-Melhorias) para conhecer as alterações desde 27/11. Consulte [Problemas conhecidos](https://github.com/GustavoTM2/TCC_Acrossing_the_World/wiki/Problemas-conhecidos) para o escopo da validação e o histórico de exportação.
